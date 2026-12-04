@@ -17,7 +17,7 @@
 <a href="mailto:singhkushagra.work@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/kushagrawho">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -119,17 +119,21 @@ A data analytics solution transforming structured datasets into business insight
 </td>
 <td width="50%">
 
-### ☁️ MLOps / AI Deployment
+### 🚦 Traffic Volume Prediction
 
-A practical engineering project focused on APIs, containerization, deployment and automation.
+**Predictive Machine Learning | Flask Web Application**
 
-**Tech:** FastAPI · Docker · AWS
+Built a machine learning web application that predicts traffic volume based on environmental and time-related factors. Integrated a trained model into a Flask application to accept user inputs and return traffic-volume predictions through a web interface.
 
-[View Project →](YOUR_PROJECT_4_LINK)
+**Key Features:**
+- Traffic-volume prediction using weather and time-based inputs
+- Data preprocessing and feature engineering
+- Integrated a trained ML model with a Flask web application
+- Model scaling and categorical encoding for input processing
 
-</td>
-</tr>
-</table>
+**Tech Stack:** Python · Flask · Scikit-learn · Pandas · NumPy · Joblib
+
+🔗 **[View Project on GitHub](https://github.com/kushagrawho/traffic-volume-prediction)**
 
 ---
 
