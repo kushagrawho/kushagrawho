@@ -1,121 +1,216 @@
+
+<!-- ================= HERO SECTION ================= -->
+
+<div align="center">
+
 # Hey, I'm Kushagra Singh 👋
 
-### AI & Data Engineer | Machine Learning • GenAI • Data Analytics • MLOps
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=AI+%26+Data+Engineer;Machine+Learning+%7C+GenAI+%7C+MLOps;Building+Intelligent+Data+Products;Turning+Ideas+Into+Working+Solutions" alt="Typing SVG" />
 
-I'm a Computer Science undergraduate at **VIT Chennai (2026) with an 8.73 CGPA**, interested in building intelligent systems that solve real-world problems.
+<p>
+  <b>AI & Data Engineer | VIT Chennai | B.Tech CSE '26</b>
+</p>
 
-I enjoy working across the entire development lifecycle — from collecting and transforming raw data to training ML models, building LLM-powered applications, developing APIs, and deploying solutions to the cloud.
+<a href="https://www.linkedin.com/in/kushagra-singh-1b857a30a">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:singhkushagra.work@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-My interests sit at the intersection of **AI engineering, data science, and software engineering**. I care about building things that work outside a notebook, are useful to people, and can scale beyond a demo.
+<img src="https://komarev.com/ghpvc/?username=kushagrawho&label=PROFILE+VIEWS&color=0e75b6&style=flat" alt="Profile views"/>
 
-Currently exploring opportunities to contribute to AI, data, and engineering teams, while also taking on interesting freelance projects.
-
----
-
-## 🧰 My Tech Stack
-
-I work across data, AI, backend development, and infrastructure.
-
-| Area | Technologies |
-|---|---|
-| **Languages** | Python, C++, SQL |
-| **Data Science & Analytics** | Pandas, NumPy, Scikit-learn, Power BI, Excel |
-| **Machine Learning & Computer Vision** | PyTorch, Scikit-learn, OpenCV, Transformers |
-| **GenAI & Agentic Systems** | LangChain, LangGraph, RAG, FAISS, OpenAI API, MCP |
-| **Backend & APIs** | FastAPI, Flask, REST APIs |
-| **Frontend** | React |
-| **Databases** | PostgreSQL, MySQL |
-| **Cloud & Infrastructure** | AWS, Azure, Docker, Kubernetes, Terraform |
-| **DevOps & Monitoring** | GitHub Actions, Linux, Git, LangSmith |
+</div>
 
 ---
 
-## 💼 Experience
+## 👨‍💻 About Me
 
-### Data Analyst Intern — Bluestock Fintech
+I'm a Computer Science undergraduate at **VIT Chennai (8.73 CGPA)** interested in building intelligent systems and data-driven applications.
 
-- Worked with financial and stock market datasets using Python, Pandas, NumPy, and SQL.
-- Cleaned, transformed, and analyzed structured datasets.
-- Developed repeatable ETL and querying workflows to support analytical reporting.
+I enjoy working across the development lifecycle — from data extraction and transformation to machine learning, GenAI applications, APIs, and cloud deployment.
 
-### Data Analyst Intern — UptoSkills
+- 🧠 Interested in AI Engineering, Machine Learning and GenAI.
+- 📊 Experienced with Python, SQL and data analytics workflows.
+- 🤖 Exploring RAG, LangGraph and agentic automation.
+- ☁️ Learning to build, deploy and monitor production-ready systems.
+- 🎯 Open to remote, onsite and freelance opportunities.
 
-- Queried and analyzed educational and learner engagement datasets using Python and SQL.
-- Worked on data validation and preparation routines.
-- Established repeatable workflows to improve the consistency of analytical datasets.
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Programming & Data
+
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres&theme=dark" />
+
+### AI / ML / GenAI
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+### Backend & Frontend
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,react&theme=dark" />
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,githubactions,linux,git&theme=dark" />
+
+</div>
+
+**Also working with:**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6B46C1?style=flat-square)
 
 ---
 
 ## 🚀 Featured Projects
 
-I believe projects should demonstrate more than familiarity with a technology. They should show the problem, the engineering behind the solution, and what was learned.
+<!-- Replace these examples with your real project names and links. -->
 
-Here are the projects I showcase:
+<table>
+<tr>
+<td width="50%">
 
-### 01. [Your Best AI / GenAI Project]
-**Tech:** Python · LangChain / LangGraph · RAG · LLMs
+### 🤖 GenAI / RAG Application
 
-A practical AI application demonstrating retrieval, intelligent workflows, and the integration of language models into a usable solution.
+An LLM-powered application demonstrating retrieval, context-aware responses and intelligent workflows.
 
-[View Repository](YOUR_PROJECT_LINK)
+**Tech:** Python · RAG · LangChain · FAISS
 
-### 02. [Your Best Machine Learning / Data Science Project]
-**Tech:** Python · Pandas · Scikit-learn · SQL
+[View Project →](YOUR_PROJECT_1_LINK)
 
-An end-to-end data science project covering data preparation, exploratory analysis, model development, evaluation, and actionable findings.
+</td>
+<td width="50%">
 
-[View Repository](YOUR_PROJECT_LINK)
+### 📊 Data Science / ML
 
-### 03. [Your Best Data Analytics / Power BI Project]
+An end-to-end machine learning project covering data preparation, analysis, model development and evaluation.
+
+**Tech:** Python · Pandas · Scikit-learn
+
+[View Project →](YOUR_PROJECT_2_LINK)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📈 Business Intelligence Dashboard
+
+A data analytics solution transforming structured datasets into business insights and visual reports.
+
 **Tech:** SQL · Python · Power BI
 
-A business-focused analytics project that transforms raw data into meaningful insights through data modeling, visualization, and KPI analysis.
+[View Project →](YOUR_PROJECT_3_LINK)
 
-[View Repository](YOUR_PROJECT_LINK)
+</td>
+<td width="50%">
 
-### 04. [Your Best MLOps / Backend Project]
-**Tech:** FastAPI · Docker · AWS / Azure · CI/CD
+### ☁️ MLOps / AI Deployment
 
-An engineering-focused project demonstrating how applications or ML solutions can be packaged, deployed, and maintained.
+A practical engineering project focused on APIs, containerization, deployment and automation.
 
-[View Repository](YOUR_PROJECT_LINK)
+**Tech:** FastAPI · Docker · AWS
 
----
+[View Project →](YOUR_PROJECT_4_LINK)
 
-## 🔬 Currently Exploring
-
-I'm continuously learning and experimenting with:
-
-- **Agentic AI:** Building multi-step workflows using LangGraph and MCP.
-- **RAG Systems:** Improving retrieval quality, contextual relevance, and evaluation.
-- **MLOps:** Model deployment, containerization, CI/CD, and monitoring.
-- **Data Engineering:** Reliable ETL pipelines, SQL optimization, and data workflows.
-- **Applied Machine Learning:** Developing practical predictive solutions for real-world problems.
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎯 What I'm Looking For
+## 💼 Experience
 
-I'm open to opportunities where I can build, learn, and contribute:
+**Data Analyst Intern — Bluestock Fintech**
 
-- AI Engineer / GenAI Engineer
-- Machine Learning Engineer / Data Scientist
-- Data Analyst / Business Intelligence Analyst
-- MLOps Engineer / AI Infrastructure Engineer
-- Freelance AI, analytics, and automation projects
+- Cleaned and transformed financial and stock market datasets.
+- Used Python, Pandas, NumPy and SQL for analytical workflows.
+- Developed repeatable ETL and querying routines.
 
-**Open to remote, on-site, and freelance opportunities.**
+**Data Analyst Intern — UptoSkills**
+
+- Queried and analyzed educational and learner engagement datasets.
+- Worked on data validation and preparation.
+- Established repeatable analytical data workflows.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img width="60%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+
+</div>
+
+---
+
+## 🔭 Currently Exploring
+
+- Agentic AI and multi-agent workflows.
+- RAG architectures and LLM evaluation.
+- Machine learning deployment and MLOps.
+- Cloud infrastructure and automation.
+- Reliable data pipelines and analytical systems.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always happy to connect with engineers, founders, recruiters, and people building interesting things.
+<div align="center">
 
-- 💼 **LinkedIn:** [Kushagra Singh](https://www.linkedin.com/in/kushagra-singh-1b857a30a)
-- 🐦 **X:** [@kushagrawho](https://x.com/kushagrawho)
-- 📧 **Email:** [singhkushagra.work@gmail.com](mailto:singhkushagra.work@gmail.com)
+<a href="https://www.linkedin.com/in/kushagra-singh-1b857a30a">
+  <img src="https://img.shields.io/badge/LinkedIn-Kushagra_Singh-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
----
+<a href="https://x.com/kushagrawho">
+  <img src="https://img.shields.io/badge/X-@kushagrawho-black?style=for-the-badge&logo=x"/>
+</a>
 
-*I like turning messy data, interesting ideas, and emerging technologies into things that actually work. Always building, experimenting, and learning.*
+<a href="mailto:singhkushagra.work@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/>
+
+**Building, experimenting, learning — one project at a time.**
+
+</div>
