@@ -151,36 +151,18 @@ A practical engineering project focused on APIs, containerization, deployment an
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kushagrawho&theme=github_dark" width="95%" alt="GitHub profile summary" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kushagrawho&theme=github_dark" width="48%" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kushagrawho&theme=github_dark" width="48%" alt="Languages used" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+## 🐍 GitHub Contribution Graph
 
-<img width="60%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-
-</div>
-
+![GitHub Contribution Snake](https://raw.githubusercontent.com/kushagrawho/traffic-volume-prediction/output/github-contribution-grid-snake-dark.svg)
 ---
 
 ## 🔭 Currently Exploring
@@ -208,9 +190,5 @@ A practical engineering project focused on APIs, containerization, deployment an
 <a href="mailto:singhkushagra.work@gmail.com">
   <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <br/>
-
-**Building, experimenting, learning — one project at a time.**
-
 </div>
