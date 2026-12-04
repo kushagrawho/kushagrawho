@@ -73,69 +73,60 @@ I enjoy working across the development lifecycle — from data extraction and tr
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6B46C1?style=flat-square)
-
 ---
 
 ## 🚀 Featured Projects
 
-<!-- Replace these examples with your real project names and links. -->
-
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 GenAI / RAG Application
+<h3>🤖 GenAI / RAG Application</h3>
 
-An LLM-powered application demonstrating retrieval, context-aware responses and intelligent workflows.
+An LLM-powered application demonstrating retrieval, context-aware responses, and intelligent workflows.
 
-**Tech:** Python · RAG · LangChain · FAISS
+<strong>Tech:</strong> Python · RAG · LangChain · FAISS
 
-[View Project →](YOUR_PROJECT_1_LINK)
+<a href="YOUR_PROJECT_1_LINK">View Project →</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Data Science / ML
+<h3>📊 Data Science / ML</h3>
 
-An end-to-end machine learning project covering data preparation, analysis, model development and evaluation.
+An end-to-end machine learning project covering data preparation, analysis, model development, and evaluation.
 
-**Tech:** Python · Pandas · Scikit-learn
+<strong>Tech:</strong> Python · Pandas · Scikit-learn
 
-[View Project →](YOUR_PROJECT_2_LINK)
+<a href="YOUR_PROJECT_2_LINK">View Project →</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📈 Business Intelligence Dashboard
+<h3>📈 Business Intelligence Dashboard</h3>
 
 A data analytics solution transforming structured datasets into business insights and visual reports.
 
-**Tech:** SQL · Python · Power BI
+<strong>Tech:</strong> SQL · Python · Power BI
 
-[View Project →](YOUR_PROJECT_3_LINK)
+<a href="YOUR_PROJECT_3_LINK">View Project →</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚦 Traffic Volume Prediction
+<h3>🚦 Traffic Volume Prediction</h3>
 
-**Predictive Machine Learning | Flask Web Application**
+A machine learning web application that predicts traffic volume using weather conditions and time-based features, deployed through a Flask interface.
 
-Built a machine learning web application that predicts traffic volume based on environmental and time-related factors. Integrated a trained model into a Flask application to accept user inputs and return traffic-volume predictions through a web interface.
+<strong>Tech:</strong> Python · Flask · Scikit-learn · Pandas · NumPy · Joblib
 
-**Key Features:**
-- Traffic-volume prediction using weather and time-based inputs
-- Data preprocessing and feature engineering
-- Integrated a trained ML model with a Flask web application
-- Model scaling and categorical encoding for input processing
+<a href="https://github.com/kushagrawho/traffic-volume-prediction">View Project →</a>
 
-**Tech Stack:** Python · Flask · Scikit-learn · Pandas · NumPy · Joblib
-
-🔗 **[View Project on GitHub](https://github.com/kushagrawho/traffic-volume-prediction)**
-
----
+</td>
+</tr>
+</table>
 
 ## 💼 Experience
 
@@ -167,16 +158,6 @@ Built a machine learning web application that predicts traffic volume based on e
 ## 🐍 GitHub Contribution Graph
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/kushagrawho/traffic-volume-prediction/output/github-contribution-grid-snake-dark.svg)
----
-
-## 🔭 Currently Exploring
-
-- Agentic AI and multi-agent workflows.
-- RAG architectures and LLM evaluation.
-- Machine learning deployment and MLOps.
-- Cloud infrastructure and automation.
-- Reliable data pipelines and analytical systems.
-
 ---
 
 ## 🤝 Let's Connect
