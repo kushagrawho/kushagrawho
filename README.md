@@ -92,15 +92,19 @@ An LLM-powered application demonstrating retrieval, context-aware responses, and
 </td>
 <td width="50%" valign="top">
 
-<h3>📊 Data Science / ML</h3>
+<h3>🌾 Agricultural Runoff Monitoring Using Satellite Images</h3>
 
-An end-to-end machine learning project covering data preparation, analysis, model development, and evaluation.
+An AI-powered machine learning project that analyzes satellite imagery to classify land cover and identify agricultural runoff risk using Random Forest, NDVI, and NDWI.
 
-<strong>Tech:</strong> Python · Pandas · Scikit-learn
+<strong>Tech:</strong> Python · NumPy · Scikit-learn · Random Forest · FastAPI
 
-<a href="YOUR_PROJECT_2_LINK">View Project →</a>
+<a href="https://github.com/kushagrawho/Agricultural-Runoff-Monitoring">View Project →</a>
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+```
 </tr>
 <tr>
 <td width="50%" valign="top">
