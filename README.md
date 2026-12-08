@@ -81,11 +81,11 @@ I enjoy working across the development lifecycle — from data extraction and tr
 <tr>
 <td width="50%" valign="top">
 
-<h3>🤖 GenAI / RAG Application</h3>
+<h3>🤖 Agentic RAG / Enterprise AI</h3>
 
-An LLM-powered application demonstrating retrieval, context-aware responses, and intelligent workflows.
+An intelligent enterprise knowledge assistant featuring agentic query planning, semantic retrieval, document reranking, LLM guardrails, and context-aware response generation.
 
-<strong>Tech:</strong> Python · RAG · LangChain · FAISS
+<strong>Tech:</strong> Python · LangGraph · LangChain · FastAPI · Qdrant · Groq · RAGAS
 
 <a href="YOUR_PROJECT_1_LINK">View Project →</a>
 
