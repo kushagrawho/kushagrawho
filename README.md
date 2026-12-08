@@ -104,7 +104,6 @@ An AI-powered machine learning project that analyzes satellite imagery to classi
 </tr>
 <tr>
 <td width="50%" valign="top">
-```
 </tr>
 <tr>
 <td width="50%" valign="top">
