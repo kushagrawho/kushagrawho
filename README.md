@@ -142,12 +142,13 @@ A machine learning web application that predicts traffic volume using weather co
 - Applied **KMeans clustering** to classify 92 companies into 5 financial groups.
 - Developed **16 REST API endpoints** using FastAPI to make financial analytics accessible.
 
-**Data Analyst Intern — UptoSkills**
+**Data Analyst Intern — UpToSkills**
 
-- Queried and analyzed educational and learner engagement datasets.
-- Worked on data validation and preparation.
-- Established repeatable analytical data workflows.
-
+- Analysed student enrollment, course engagement, and learning performance data.
+- Used Python, Pandas, NumPy, SQL, and Excel for data cleaning and analysis.
+- Built interactive Power BI dashboards to monitor student and course performance.
+- Conducted EDA to identify learning trends, course popularity, and student drop-off patterns.
+- Automated reporting workflows and generated actionable insights to support platform improvements.
 ---
 
 ## 📊 GitHub Analytics
