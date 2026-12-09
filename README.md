@@ -135,9 +135,12 @@ A machine learning web application that predicts traffic volume using weather co
 
 **Data Analyst Intern — Bluestock Fintech**
 
-- Cleaned and transformed financial and stock market datasets.
-- Used Python, Pandas, NumPy and SQL for analytical workflows.
-- Developed repeatable ETL and querying routines.
+- Developed an end-to-end Nifty 100 Financial Analytics Platform, analysing financial data for **92 companies** across **11 sectors**.
+- Built Python-based ETL pipelines using Pandas and NumPy, implementing **16 data quality checks** to ensure data accuracy and consistency.
+- Performed financial ratio analysis, company screening, peer benchmarking, valuation analysis, and cash flow analysis.
+- Created interactive **Streamlit dashboards** and automated company and sector reports to present financial insights.
+- Applied **KMeans clustering** to classify 92 companies into 5 financial groups.
+- Developed **16 REST API endpoints** using FastAPI to make financial analytics accessible.
 
 **Data Analyst Intern — UptoSkills**
 
