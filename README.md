@@ -107,13 +107,11 @@ An AI-powered machine learning project that analyzes satellite imagery to classi
 <tr>
 <td width="50%" valign="top">
 
-<h3>📈 Business Intelligence Dashboard</h3>
+<h3>🛒 Blinkit Sales Analysis</h3>
 
-A data analytics solution transforming structured datasets into business insights and visual reports.
+End-to-end retail data analysis on 8,523 records—cleaning categories, computing KPIs ($1.20M total sales, $140 avg order, 4.0 rating), querying sales trends across item types and outlets, and building dashboard reports.
 
-<strong>Tech:</strong> SQL · Python · Power BI
-
-<a href="YOUR_PROJECT_3_LINK">View Project →</a>
+<strong>Tech:</strong> SQL · Python · Excel · Power BI
 
 </td>
 <td width="50%" valign="top">
